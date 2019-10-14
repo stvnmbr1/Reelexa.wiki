@@ -9,3 +9,5 @@ https://developer.amazon.com/docs/custom-skills/request-and-response-json-refere
 https://medium.com/datadriveninvestor/building-your-own-alexa-skill-from-scratch-2019-edition-957d776e22d5
 
 https://developer.amazon.com/docs/custom-skills/host-a-custom-skill-as-a-web-service.html
+
+https://developer.amazon.com/docs/alexa-skills-kit-sdk-for-python/host-web-service.html
