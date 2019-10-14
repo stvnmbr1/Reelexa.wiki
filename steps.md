@@ -17,3 +17,5 @@ The first time you use ASK CLI, you must use the ask init command to initialize 
 
     Using this command will create a local skill project directory, then clone an existing skill from the development stage to the local directory. This command downloads all parts of the skill, including the skill manifest, interaction model, and skill code (if your skill uses AWS Lambda). After cloning, you can make changes locally, then deploy them easily using the ask deploy command. For more information, see clone command. 
 ***
+
+ask new --template --url http://skilltemplates.com/templates.json
