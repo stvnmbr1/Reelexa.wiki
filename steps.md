@@ -17,4 +17,4 @@ The first time you use ASK CLI, you must use the ask init command to initialize 
 
 npm install -g ask-cli
 
-ask new --template --url http://skilltemplates.com/templates.json
+ask new --url http://skilltemplates.com/templates.json -n AWS_Reef-Pi
