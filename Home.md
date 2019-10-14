@@ -13,3 +13,5 @@ https://developer.amazon.com/docs/custom-skills/host-a-custom-skill-as-a-web-ser
 https://developer.amazon.com/docs/alexa-skills-kit-sdk-for-python/host-web-service.html
 
 https://www.youtube.com/watch?v=T2xc42UlYqo
+
+https://www.instructables.com/id/Smart-Home-Monitoring-Using-Alexa-and-Arduino/
