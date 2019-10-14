@@ -18,3 +18,8 @@ The first time you use ASK CLI, you must use the ask init command to initialize 
 npm install -g ask-cli
 
 ask new --url http://skilltemplates.com/templates.json -n AWS_Reef-Pi
+
+
+https://developer.amazon.com/docs/smapi/manage-credentials-with-ask-cli.html#aws-credentials
+
+
