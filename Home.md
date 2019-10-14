@@ -11,3 +11,5 @@ https://medium.com/datadriveninvestor/building-your-own-alexa-skill-from-scratch
 https://developer.amazon.com/docs/custom-skills/host-a-custom-skill-as-a-web-service.html
 
 https://developer.amazon.com/docs/alexa-skills-kit-sdk-for-python/host-web-service.html
+
+https://www.youtube.com/watch?v=T2xc42UlYqo
