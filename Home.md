@@ -1,0 +1,11 @@
+Welcome to the Reeflexa wiki!
+
+links to understand how everything works:
+
+https://developer.amazon.com/blogs/alexa/post/a9ef18b2-ef68-44d4-86eb-dbdb293853bb/alexa-skill-recipe-making-http-requests-to-get-data-from-an-external-api
+
+https://developer.amazon.com/docs/custom-skills/request-and-response-json-reference.html
+
+https://medium.com/datadriveninvestor/building-your-own-alexa-skill-from-scratch-2019-edition-957d776e22d5
+
+https://developer.amazon.com/docs/custom-skills/host-a-custom-skill-as-a-web-service.html
