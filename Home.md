@@ -15,3 +15,6 @@ https://developer.amazon.com/docs/alexa-skills-kit-sdk-for-python/host-web-servi
 https://www.youtube.com/watch?v=T2xc42UlYqo
 
 https://www.instructables.com/id/Smart-Home-Monitoring-Using-Alexa-and-Arduino/
+
+
+https://www.hackster.io/nishit-patel/controlling-raspberry-pi-using-alexa-33715b
