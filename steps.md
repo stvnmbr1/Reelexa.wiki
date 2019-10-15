@@ -23,3 +23,4 @@ ask new --url http://skilltemplates.com/templates.json -n AWS_Reef-Pi
 https://developer.amazon.com/docs/smapi/manage-credentials-with-ask-cli.html#aws-credentials
 
 
+https://www.npmjs.com/package/alexa-skill-local
