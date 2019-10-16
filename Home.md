@@ -14,6 +14,8 @@ https://developer.amazon.com/docs/alexa-skills-kit-sdk-for-python/host-web-servi
 
 https://www.youtube.com/watch?v=T2xc42UlYqo
 
+https://labouardy.com/real-time-infrastructure-monitoring-amazon-echo/
+
 https://www.instructables.com/id/Smart-Home-Monitoring-Using-Alexa-and-Arduino/
 
 
