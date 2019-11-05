@@ -1,4 +1,4 @@
-# channel:
+CHANNEL:
 * payloads
 
 GET :
