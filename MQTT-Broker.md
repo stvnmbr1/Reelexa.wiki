@@ -1,20 +1,21 @@
-# channels:
+# channel:
+* payloads
 
-Get Info:
-* get-sysinfo
-* get-networkinfo
-* get-equipment
-* get-lights
-* get-temperature
-* get-ATO
-* get-ph
-* get-timer
-* get-macro
+GET :
+* sysinfo
+* networkinfo
+* equipment
+* lights
+* temperature
+* ATO
+* ph
+* timer
+* macro
 
-Get Stats:
-* get-stats-temperature
-* get-stats-ATO
-* get-stats-PH
+GET-STATS:
+* temperature
+* ATO
+* PH
 
 Run:
 * run-macro
