@@ -1,3 +1,9 @@
+**mqtt-sender**
+
+will publish values to channels, similar to api path, every 30 seconds. This allows other platforms to subscribe to eg temperature readings from reef-pi 
+
+**Send commands to mqtt-launcher**
+
 CHANNEL:
 * payloads
 
