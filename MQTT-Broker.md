@@ -2,26 +2,32 @@ CHANNEL:
 * payloads
 
 GET :
-* sysinfo
-* networkinfo
+* settings
 * equipment
 * lights
 * temperature
-* ATO
-* ph
-* timer
-* macro
+* ATOs
+* phs
+* dosers
+* timers
+* macros
 
-GET-STATS:
-* temperature
-* ATO
-* PH
+PROM:
+* temperature - optional: [average time]
+* ATO - optional: [average time]
+* PH - optional :[average time]
 
-Run:
-* run-macro
-* run-timer
+POST:
+* macro [macroname]
+* timer [timername]
 
-Set:
-* set-timer
-* set-macro
-* set-lights
+PUT:
+* settings [payload]
+* equipment [payload]
+* lights [payload]
+* temperature [payload]
+* ATOs [payload]
+* phs [payload]
+* dosers [payload]
+* timers [payload]
+* macros [payload]
