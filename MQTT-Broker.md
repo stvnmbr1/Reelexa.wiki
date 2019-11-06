@@ -3,6 +3,13 @@ CHANNEL:
 
 GET :
 * settings
+* info
+* capabilities
+* telemetry
+* dashboard
+* errors
+* health_stats
+* pwm_profiles
 * equipment
 * lights
 * temperature
@@ -11,6 +18,13 @@ GET :
 * dosers
 * timers
 * macros
+* drivers
+* display
+* camera [config, list, latest]
+* connectors
+* inlets
+* jacks
+* analog_inputs
 
 PROM:
 * temperature - optional: [average time]
@@ -20,6 +34,17 @@ PROM:
 POST:
 * macro [macroname]
 * timer [timername]
+* admin [poweroff, reboot, reload]
+* display [on, off]
+* settings [payload]
+* telemetry [payload]
+* dashboard [payload]
+* pwm_profiles [id && payload]
+* camera [config, shoot]
+* connectors
+* inlets
+* jacks
+* analog_inputs
 
 PUT:
 * settings [payload]
